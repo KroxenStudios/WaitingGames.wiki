@@ -1,0 +1,3 @@
+**Bastelkarre / MultiplayerRoom** is an online multiplayer sandbox game focused on building and experimenting with vehicles. Players can assemble their own designs from modular blocks or use preset vehicle templates as a starting point. The open-ended building system encourages players to try different combinations and create a variety of vehicles.
+
+Players can join online rooms with up to 12 people in a session, building and playing together. The game also features a JSON-based save feature for storing vehicle builds.
