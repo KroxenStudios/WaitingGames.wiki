@@ -1,0 +1,1 @@
+E-Scooter Klicker is an idle clicker game focused on gradually building and upgrading an e-scooter operation. Players earn progress over time, unlock upgrades, and reach milestones as their operation expands. Designed primarily as an AFK game, it allows progression to continue with minimal active input.
