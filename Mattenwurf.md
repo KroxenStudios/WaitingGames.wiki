@@ -1,0 +1,3 @@
+**Mattenwurf** is a casual skill game in which players throw newspapers onto doorsteps by clicking or tapping a target. Players earn points for landing deliveries on the doormat, with higher rewards for accurate throws and consecutive successful deliveries. Hitting windows or garden objects deducts points.
+
+Throw speed varies slightly, adding a timing challenge. Players can spend in-game coins on an upgrade that makes throws steadier. The game features a side-scrolling suburban setting and supports mouse and touch controls.
